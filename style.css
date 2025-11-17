@@ -1,0 +1,97 @@
+
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --text: #e6edf3;
+      --accent: #2f81f7;
+      --accent-light: #1f6feb;
+      --radius: 18px;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg); color: var(--text);
+      font-family: "Inter", sans-serif;
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      padding: 80px 20px;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1400'); background-size: cover; background-position: center;
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+    h1 {
+      font-size: 48px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 20px;
+      opacity: .9;
+    }
+    .btn-main {
+      display: inline-block;
+      margin-top: 30px;
+      background: var(--accent);
+      color: white;
+      padding: 14px 32px;
+      border-radius: var(--radius);
+      text-decoration: none;
+      font-weight: 600;
+      transition: .3s;
+    }
+    .btn-main:hover {
+      background: var(--accent-light);
+    }
+    section {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+      margin-top: 25px;
+    }
+    .card {
+      background: var(--card); color: var(--text);
+      padding: 26px;
+      border-radius: var(--radius);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      transition: .3s;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 26px rgba(0,0,0,0.12);
+    }
+    .example-box {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .ex {
+      flex: 1 1 300px;
+      background: var(--card); color: var(--text);
+      padding: 20px;
+      border-radius: var(--radius);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    }
+    footer {
+      margin-top: 80px;
+      padding: 30px;
+      text-align: center;
+      font-size: 14px;
+      color: #555;
+    }
+  
